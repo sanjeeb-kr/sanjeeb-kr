@@ -1,121 +1,114 @@
-<!--
-  GitHub Profile README for @sanjeeb-kr
-  Create a PUBLIC repository named exactly: sanjeeb-kr
-  Place this file at the repository root as README.md.
--->
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:0F766E&height=210&section=header&text=Sanjeeb%20Kumar&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20%7C%20Data%20Science%20%7C%20AI%2FML&descAlignY=60&descSize=16" alt="Sanjeeb Kumar profile banner" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=820&lines=Computer+Science+Undergraduate;Exploring+Data+Science+%26+Machine+Learning;Building+practical+data-driven+applications;Python+%7C+SQL+%7C+Django+%7C+Power+BI" alt="Typing introduction" />
-</div>
+<p align="center"><img src="./assets/header.svg" alt="Sanjeeb Kumar, data science, machine learning and Django developer" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/sanjeeb-kr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/sanjeeb-kr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/sanjeeb-kr/sanjeeb-portfolio"><img src="https://img.shields.io/badge/Portfolio%20Source-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source code" /></a>
+<a href="https://www.linkedin.com/in/sanjeeb-kr"><img src="https://img.shields.io/badge/LinkedIn-14213d?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/sanjeeb_18/"><img src="https://img.shields.io/badge/LeetCode-14213d?style=for-the-badge&logo=leetcode&logoColor=ffb454" alt="LeetCode"></a>
+<a href="mailto:sanjeebsk.160204@gmail.com"><img src="https://img.shields.io/badge/Email-14213d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://wa.me/918240409227"><img src="https://img.shields.io/badge/WhatsApp-14213d?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp"></a>
+<a href="https://www.instagram.com/sanjeeb._.18/"><img src="https://img.shields.io/badge/Instagram-14213d?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"></a>
 </p>
 
----
+I build things that turn data into something people can use: price prediction models, dashboards and Django web apps. I'm looking for **internships and full-time roles** in data science, AI/ML, data analysis and software engineering.
 
-## About me
+## Projects
 
-I'm a Computer Science undergraduate interested in **Data Science, Machine Learning, and backend development**. I enjoy working with data—from cleaning and exploration to building predictive models—and turning ideas into practical applications.
+Click a project to open it.
 
-- **Focus areas:** Data analysis, machine learning, NLP, and Python-based application development.
-- **Working with:** Python, C++, SQL, Django, PostgreSQL, and Power BI.
-- **Approach:** Learn by building, experiment with data, and keep improving through hands-on projects.
-- **Currently exploring:** Generative AI, applied ML workflows, and building reliable data-driven products.
+<details open>
+<summary><b>ArtConnect</b>: a marketplace connecting artists and clients</summary>
+<br>
 
-## Tech stack
+- Artist profiles, portfolios, services and commissions
+- Authentication with role-based access, ratings and reviews
+- Work-status tracking and automatic earnings totals
 
-### Languages & development
+`Python` `Django` `PostgreSQL` `Tailwind CSS`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,django,postgres,mongodb,git,github,vscode&perline=6" alt="Python, C++, JavaScript, HTML, CSS, Django, PostgreSQL, MongoDB, Git, GitHub and VS Code" />
-</p>
+**[Live app](https://artconnect-dak2.onrender.com/)** | **[Code](https://github.com/sanjeeb-kr/ArtConnect)**
 
-### Data, analytics & machine learning
+```mermaid
+flowchart LR
+  C[Client] --> D[Discover artists] --> R[Request commission] --> T[Track work] --> V[Rate and review]
+  A[Artist] --> P[Portfolio and services] --> D
+  T --> E[Earnings summary]
+```
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Power Query" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+<details>
+<summary><b>CarValue</b>: used car price estimation</summary>
+<br>
 
-## Featured projects
+- Regression models trained on 15,000+ car records
+- Preprocessing, feature engineering and evaluation with Scikit-learn
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sanjeeb-kr/l_car_price_predictor">CarValue — Used Car Price Predictor</a></h3>
-      <p>A machine-learning application that estimates used-car prices from vehicle attributes, supported by a data-cleaning and model-training workflow.</p>
-      <p><sub>Python · Pandas · scikit-learn · Flask</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sanjeeb-kr/ArtConnect">ArtConnect — Creative Marketplace</a></h3>
-      <p>A Django marketplace connecting artists and clients, with portfolios, service listings, commission workflows, role-based access, ratings, and reviews.</p>
-      <p><sub>Python · Django · PostgreSQL · Tailwind CSS</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sanjeeb-kr/new_york_property">New York Property Analysis</a></h3>
-      <p>A Power BI dashboard project focused on exploring property pricing trends and presenting insights through data visualizations.</p>
-      <p><sub>Power BI · DAX · Power Query</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sanjeeb-kr/news_sum">News Summarizer & Analyzer</a></h3>
-      <p>A Python web application prototype for summarizing news content and exploring text signals such as sentiment.</p>
-      <p><sub>Python · Flask · TextBlob · Gemini API</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sanjeeb-kr/INT375_project">COVID-19 Data Analysis</a></h3>
-      <p>Exploratory analysis of cases, tests, and deaths across New York City ZIP codes, supported by trend charts, distributions, and heatmaps.</p>
-      <p><sub>Python · Pandas · Data Visualization</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sanjeeb-kr/sanjeeb-portfolio">Personal Portfolio Website</a></h3>
-      <p>A portfolio website built to present projects and development work through a modern, responsive interface.</p>
-      <p><sub>React · Vite · Tailwind CSS · Framer Motion</sub></p>
-    </td>
-  </tr>
-</table>
+`Python` `Pandas` `Scikit-learn`
 
-## GitHub analytics
+**[Live app](https://l-car-price-predictor.onrender.com/)** | **[Code](https://github.com/sanjeeb-kr/l_car_price_predictor)**
+</details>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjeeb-kr&show_icons=true&rank_icon=github&include_all_commits=true&hide_border=true&theme=tokyonight&bg_color=0B1020" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjeeb-kr&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0B1020" alt="Most used programming languages" />
-</div>
+<details>
+<summary><b>Property Pricing Analytics</b>: New York sales dashboard</summary>
+<br>
 
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sanjeeb-kr&theme=tokyonight&hide_border=true&background=0B1020" alt="GitHub contribution streak" />
-</div>
+- Borough-level sales trends with slicers and KPI cards
+- DAX, Power Query and data modelling
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjeeb-kr&theme=tokyo-night&hide_border=true&bg_color=0B1020&area=true" alt="GitHub contribution activity graph" />
-</div>
+`Power BI` `DAX` `Power Query`
 
-## Let's connect
+**[Live dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D)**
+</details>
 
-I'm always interested in learning, collaborating on useful projects, and connecting with people working across data, AI, and software development.
+## Toolbox
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,java,js,django,postgres,html,css,sklearn,git,github&perline=11" alt="Python, C++, Java, JavaScript, Django, PostgreSQL, HTML, CSS, Scikit-learn, Git, GitHub"></p>
+
+Also: SQL, Pandas, NumPy, Apache Spark, Apache Hadoop, Power BI and Excel.
+
+## Problem solving
+
+<p align="center"><a href="https://leetcode.com/u/sanjeeb_18/"><img src="https://leetcard.jacoblin.cool/sanjeeb_18?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode statistics"></a></p>
+
+## GitHub activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanjeeb-kr/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/sanjeeb-kr">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://github.com/sanjeeb-kr/sanjeeb-portfolio">Portfolio source</a>
+<img src="./profile/stats.svg" alt="GitHub statistics" height="170">
+<img src="./profile/top-langs.svg" alt="Most used languages" height="170">
+</p>
+<p align="center"><img src="./profile/streak.svg" alt="Contribution streak"></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+  <img src="./profile/snake.svg" alt="Snake eating my contribution graph" width="100%">
+</picture>
 </p>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:172554,100:0B1020&height=100&section=footer" alt="Decorative footer wave" />
-</div>
+## Patents, training and certificates
+
+<details>
+<summary><b>Two patent applications filed in India</b></summary>
+<br>
+
+| Title | Application no. | Filed |
+|---|---|---|
+| Adaptive Predictive Synchronization System for Digital Twin-Based Industrial Safety | 202611098351 | 2026 |
+| Intelligent Multi-User Augmented Reality Laboratory | 202511052915 | 2025 |
+</details>
+
+<details>
+<summary><b>Training and certificates</b></summary>
+<br>
+
+- AI-Powered NLP training, AlgoTutor (2025): built an extractive news summarizer
+- Mastering Data Structures and Algorithms, AlgoTutor (2025)
+- Cloud Computing, NPTEL (2025)
+- Object Oriented Programming, iamneo (2024)
+- Software Engineering: Implementation and Testing, Coursera (2024)
+- SQL: A Practical Introduction, Coursera (2024)
+</details>
+
+<details>
+<summary><b>Beyond code</b></summary>
+<br>
+
+I run regularly, and I value discipline and adaptability.
+</details>
