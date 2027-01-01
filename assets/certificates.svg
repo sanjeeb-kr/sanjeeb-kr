@@ -29,7 +29,7 @@
     <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">AI-Powered NLP</text>
     <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Training</text>
     <rect x="18" y="116" width="136" height="22" rx="6" fill="#1a1f36" stroke="#f472b6" stroke-opacity="0.35"/>
-    <text x="86" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#f9a8d4" class="mono">AlgoTutor · 2025</text>
+    <text x="86" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#f9a8d4" class="mono">AlgoTutor, 2025</text>
   </g>
 
   <!-- CERT 2: DSA -->
@@ -44,7 +44,7 @@
     <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Data Structures and</text>
     <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Algorithms</text>
     <rect x="18" y="116" width="136" height="22" rx="6" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.35"/>
-    <text x="86" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#fde68a" class="mono">AlgoTutor · 2025</text>
+    <text x="86" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#fde68a" class="mono">AlgoTutor, 2025</text>
   </g>
 
   <!-- CERT 3: Cloud Computing -->
@@ -56,7 +56,7 @@
     <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Cloud Computing</text>
     <text x="18" y="99" font-size="14" fill="#94a3b8">Distributed systems &amp; cloud</text>
     <rect x="18" y="116" width="114" height="22" rx="6" fill="#1a1f36" stroke="#34d399" stroke-opacity="0.35"/>
-    <text x="75" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#a7f3d0" class="mono">NPTEL · 2025</text>
+    <text x="75" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#a7f3d0" class="mono">NPTEL, 2025</text>
   </g>
 
   <!-- CERT 4: OOP -->
@@ -68,7 +68,7 @@
     <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Object Oriented</text>
     <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Programming</text>
     <rect x="18" y="116" width="118" height="22" rx="6" fill="#1a1f36" stroke="#a78bfa" stroke-opacity="0.35"/>
-    <text x="77" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#ddd6fe" class="mono">iamneo · 2024</text>
+    <text x="77" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#ddd6fe" class="mono">iamneo, 2024</text>
   </g>
 
   <!-- CERT 5: Software Engineering -->
@@ -80,7 +80,7 @@
     <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Software Engineering:</text>
     <text x="18" y="99" font-size="16" font-weight="700" fill="#f8fafc">Implementation &amp; Testing</text>
     <rect x="18" y="116" width="132" height="22" rx="6" fill="#1a1f36" stroke="#38bdf8" stroke-opacity="0.35"/>
-    <text x="84" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#bae6fd" class="mono">Coursera · 2024</text>
+    <text x="84" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#bae6fd" class="mono">Coursera, 2024</text>
   </g>
 
   <!-- CERT 6: SQL -->
@@ -93,6 +93,6 @@
     <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">SQL: A Practical</text>
     <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Introduction</text>
     <rect x="18" y="116" width="132" height="22" rx="6" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.35"/>
-    <text x="84" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#fde68a" class="mono">Coursera · 2024</text>
+    <text x="84" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#fde68a" class="mono">Coursera, 2024</text>
   </g>
 </svg>

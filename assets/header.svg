@@ -96,7 +96,7 @@
     <!-- Status Pill -->
     <rect x="52" y="42" width="388" height="32" rx="16" fill="#131e38" stroke="#2a3b61" stroke-width="1"/>
     <circle cx="72" cy="58" r="5" fill="#34d399" class="pulseDot" filter="url(#glow)"/>
-    <text x="86" y="63" font-size="12" font-weight="600" letter-spacing="1.1" fill="#cbd5e1" class="mono">OPEN TO AI/ML, SWE &amp; DATA ROLES</text>
+    <text x="86" y="63" font-size="12" font-weight="600" letter-spacing="0.6" fill="#cbd5e1" class="mono">Available for 2027 Engineering &amp; Data Roles</text>
 
     <!-- Main Name -->
     <text x="52" y="148" font-size="64" font-weight="800" letter-spacing="-1.5" fill="url(#nameGrad)">Sanjeeb Kumar</text>
@@ -108,22 +108,22 @@
     <text x="72" y="200" font-size="28" font-weight="700" fill="#a78bfa" class="role role3">Data Scientist</text>
 
     <!-- Education & Tagline -->
-    <text x="52" y="246" font-size="18" font-weight="500" fill="#94a3b8">B.Tech CSE (2027) · Lovely Professional University</text>
-    <text x="52" y="274" font-size="15" fill="#64748b">Turning raw data into predictive models, interactive dashboards &amp; scalable web apps.</text>
+    <text x="52" y="246" font-size="18" font-weight="500" fill="#94a3b8">B.Tech in Computer Science (2027), Lovely Professional University</text>
+    <text x="52" y="274" font-size="15" fill="#64748b">Building machine learning models, analytical dashboards, and full-stack web applications.</text>
 
     <!-- KPI Highlight Pills -->
     <g transform="translate(52, 302)">
-      <rect x="0" y="0" width="138" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
+      <rect x="0" y="0" width="154" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
       <text x="16" y="18" font-size="11" fill="#94a3b8" class="mono">OFFERS</text>
-      <text x="16" y="34" font-size="14" font-weight="700" fill="#a78bfa">Accenture · TCS</text>
+      <text x="16" y="34" font-size="14" font-weight="700" fill="#a78bfa">Accenture, TCS</text>
 
-      <rect x="150" y="0" width="128" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
-      <text x="166" y="18" font-size="11" fill="#94a3b8" class="mono">PATENTS</text>
-      <text x="166" y="34" font-size="14" font-weight="700" fill="#fbbf24">2 Filed (India)</text>
+      <rect x="166" y="0" width="136" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
+      <text x="182" y="18" font-size="11" fill="#94a3b8" class="mono">PATENTS</text>
+      <text x="182" y="34" font-size="14" font-weight="700" fill="#fbbf24">2 Filed in India</text>
 
-      <rect x="290" y="0" width="154" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
-      <text x="306" y="18" font-size="11" fill="#94a3b8" class="mono">LIVE BUILDS</text>
-      <text x="306" y="34" font-size="14" font-weight="700" fill="#34d399">ML · Django · BI</text>
+      <rect x="314" y="0" width="158" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
+      <text x="330" y="18" font-size="11" fill="#94a3b8" class="mono">FOCUS</text>
+      <text x="330" y="34" font-size="14" font-weight="700" fill="#34d399">ML, Web &amp; BI</text>
     </g>
 
     <!-- RIGHT SECTION: Pictorial Neural + Regression Telemetry Panel -->
@@ -181,7 +181,7 @@
 
       <!-- Regression & Trend Chart (Right side of panel) -->
       <g transform="translate(222, 62)">
-        <text x="0" y="8" font-size="11" fill="#64748b" class="mono">MODEL FIT · R² TREND</text>
+        <text x="0" y="8" font-size="11" fill="#64748b" class="mono">REGRESSION MODEL FIT</text>
 
         <!-- Axes -->
         <line x1="0" y1="168" x2="258" y2="168" stroke="#334155" stroke-width="1.5"/>

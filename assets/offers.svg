@@ -57,7 +57,7 @@
     <line x1="24" y1="112" x2="414" y2="112" stroke="#263452" stroke-width="1"/>
     <circle cx="34" cy="133" r="8" fill="#14332a" stroke="#34d399" stroke-width="1.5" class="checkPulse"/>
     <path d="M 30 133 L 33 136 L 39 130" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="50" y="137" font-size="12" font-weight="600" fill="#94a3b8" class="mono">CAMPUS PLACEMENT · VERIFIED OFFER</text>
+    <text x="50" y="137" font-size="12" font-weight="600" fill="#94a3b8" class="mono">Campus placement offer received</text>
   </g>
 
   <!-- CARD 2: TCS -->
@@ -79,6 +79,6 @@
     <line x1="24" y1="112" x2="414" y2="112" stroke="#263452" stroke-width="1"/>
     <circle cx="34" cy="133" r="8" fill="#14332a" stroke="#34d399" stroke-width="1.5" class="checkPulse"/>
     <path d="M 30 133 L 33 136 L 39 130" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="50" y="137" font-size="12" font-weight="600" fill="#94a3b8" class="mono">CAMPUS PLACEMENT · VERIFIED OFFER</text>
+    <text x="50" y="137" font-size="12" font-weight="600" fill="#94a3b8" class="mono">Campus placement offer received</text>
   </g>
 </svg>
