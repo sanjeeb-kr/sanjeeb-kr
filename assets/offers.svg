@@ -1,1 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 138" width="900" height="138" role="img" aria-label="Offer letters from Accenture and TCS"><style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.b{animation:g 4s ease-in-out infinite}@keyframes g{0%,100%{stroke-opacity:.25}50%{stroke-opacity:1}}@media (prefers-reduced-motion:reduce){.b{animation:none}}</style><rect x="4" y="4" width="440" height="130" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:0s" x="4" y="4" width="440" height="130" rx="16" fill="none" stroke="#b57bff" stroke-width="3"/><text x="224" y="66" font-size="42" font-weight="700" text-anchor="middle" style="fill:#f4f7fb">Accenture</text><text x="224" y="106" font-size="20" font-weight="400" text-anchor="middle" style="fill:#b57bff">Offer letter received</text><rect x="456" y="4" width="440" height="130" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:2s" x="456" y="4" width="440" height="130" rx="16" fill="none" stroke="#5ec8e5" stroke-width="3"/><text x="676" y="66" font-size="42" font-weight="700" text-anchor="middle" style="fill:#f4f7fb">TCS</text><text x="676" y="106" font-size="20" font-weight="400" text-anchor="middle" style="fill:#5ec8e5">Offer letter received</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 166" width="900" height="166" role="img" aria-label="Offer letters from Accenture and TCS">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <radialGradient id="accGlow" cx="20%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tcsGlow" cx="20%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .borderPulse { animation: bPulse 4s ease-in-out infinite; }
+    @keyframes bPulse {
+      0%, 100% { stroke-opacity: 0.35; }
+      50% { stroke-opacity: 1; }
+    }
+    .checkPulse { animation: cPulse 2.6s ease-in-out infinite; }
+    @keyframes cPulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .borderPulse, .checkPulse { animation: none; }
+    }
+  </style>
+
+  <!-- CARD 1: ACCENTURE -->
+  <g transform="translate(4, 4)">
+    <rect width="438" height="158" rx="18" fill="url(#cardBg)"/>
+    <rect width="438" height="158" rx="18" fill="url(#accGlow)"/>
+    <rect width="438" height="158" rx="18" fill="none" stroke="#a78bfa" stroke-width="2" class="borderPulse"/>
+
+    <!-- Pictorial Emblem: Accenture Chevron -->
+    <rect x="24" y="28" width="68" height="68" rx="16" fill="#1e1b4b" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M 46 46 L 72 62 L 46 78" fill="none" stroke="#a78bfa" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowSoft)"/>
+
+    <!-- Title & Subtitle -->
+    <text x="112" y="56" font-size="34" font-weight="800" fill="#f8fafc">Accenture</text>
+    <text x="112" y="84" font-size="16" font-weight="500" fill="#c4b5fd">Offer letter received</text>
+
+    <!-- Bottom Status Strip -->
+    <line x1="24" y1="112" x2="414" y2="112" stroke="#263452" stroke-width="1"/>
+    <circle cx="34" cy="133" r="8" fill="#14332a" stroke="#34d399" stroke-width="1.5" class="checkPulse"/>
+    <path d="M 30 133 L 33 136 L 39 130" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="137" font-size="12" font-weight="600" fill="#94a3b8" class="mono">CAMPUS PLACEMENT · VERIFIED OFFER</text>
+  </g>
+
+  <!-- CARD 2: TCS -->
+  <g transform="translate(458, 4)">
+    <rect width="438" height="158" rx="18" fill="url(#cardBg)"/>
+    <rect width="438" height="158" rx="18" fill="url(#tcsGlow)"/>
+    <rect width="438" height="158" rx="18" fill="none" stroke="#38bdf8" stroke-width="2" class="borderPulse" style="animation-delay: 2s;"/>
+
+    <!-- Pictorial Emblem: TCS Geometric Crest -->
+    <rect x="24" y="28" width="68" height="68" rx="16" fill="#0c263b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5"/>
+    <circle cx="58" cy="62" r="18" fill="none" stroke="#38bdf8" stroke-width="3.5" filter="url(#glowSoft)"/>
+    <path d="M 48 62 H 68 M 58 52 V 72" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Title & Subtitle -->
+    <text x="112" y="56" font-size="34" font-weight="800" fill="#f8fafc">TCS</text>
+    <text x="112" y="84" font-size="16" font-weight="500" fill="#7dd3fc">Offer letter received</text>
+
+    <!-- Bottom Status Strip -->
+    <line x1="24" y1="112" x2="414" y2="112" stroke="#263452" stroke-width="1"/>
+    <circle cx="34" cy="133" r="8" fill="#14332a" stroke="#34d399" stroke-width="1.5" class="checkPulse"/>
+    <path d="M 30 133 L 33 136 L 39 130" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="137" font-size="12" font-weight="600" fill="#94a3b8" class="mono">CAMPUS PLACEMENT · VERIFIED OFFER</text>
+  </g>
+</svg>

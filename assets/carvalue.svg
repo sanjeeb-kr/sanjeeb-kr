@@ -1,7 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="900" height="274" role="img" aria-label="CarValue: Car records, then Data cleaning, then Feature engineering, then Regression training, then Price estimate">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f7fb}
-.flow{stroke-dasharray:6 8;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-14}}
-.box{animation:g 5s ease-in-out infinite}@keyframes g{0%,30%,100%{stroke-opacity:.25}12%{stroke-opacity:1}}
-.r{opacity:0;animation:r 9s infinite}@keyframes r{0%{opacity:0}5%,30%{opacity:1}35%,100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.flow,.box{animation:none}.r{animation:none}.r1{opacity:1}}</style>
-<rect width="900" height="274" rx="18" fill="#101a33"/><text x="28" y="48" font-size="32" font-weight="700">CarValue</text><text x="28" y="78" font-size="19" style="fill:#a9b8d0">Used car price estimation from 15,000+ records</text><rect x="28" y="90" width="64" height="4" rx="2" fill="#ffb454"/><rect class="box" style="animation-delay:0s" x="24" y="122" width="140" height="92" rx="14" fill="#1b2a4d" stroke="#ffb454" stroke-width="3"/><text x="94" y="162" text-anchor="middle" font-size="19" font-weight="600">Car</text><text x="94" y="188" text-anchor="middle" font-size="19" font-weight="600">records</text><path class="flow" d="M167 168H199" stroke="#ffb454" stroke-width="4"/><rect class="box" style="animation-delay:1s" x="202" y="122" width="140" height="92" rx="14" fill="#1b2a4d" stroke="#ffb454" stroke-width="3"/><text x="272" y="162" text-anchor="middle" font-size="19" font-weight="600">Data</text><text x="272" y="188" text-anchor="middle" font-size="19" font-weight="600">cleaning</text><path class="flow" d="M345 168H377" stroke="#ffb454" stroke-width="4"/><rect class="box" style="animation-delay:2s" x="380" y="122" width="140" height="92" rx="14" fill="#1b2a4d" stroke="#ffb454" stroke-width="3"/><text x="450" y="162" text-anchor="middle" font-size="19" font-weight="600">Feature</text><text x="450" y="188" text-anchor="middle" font-size="19" font-weight="600">engineering</text><path class="flow" d="M523 168H555" stroke="#ffb454" stroke-width="4"/><rect class="box" style="animation-delay:3s" x="558" y="122" width="140" height="92" rx="14" fill="#1b2a4d" stroke="#ffb454" stroke-width="3"/><text x="628" y="162" text-anchor="middle" font-size="19" font-weight="600">Regression</text><text x="628" y="188" text-anchor="middle" font-size="19" font-weight="600">training</text><path class="flow" d="M701 168H733" stroke="#ffb454" stroke-width="4"/><rect class="box" style="animation-delay:4s" x="736" y="122" width="140" height="92" rx="14" fill="#1b2a4d" stroke="#ffb454" stroke-width="3"/><text x="806" y="162" text-anchor="middle" font-size="19" font-weight="600">Price</text><text x="806" y="188" text-anchor="middle" font-size="19" font-weight="600">estimate</text><text x="28" y="252" font-size="18" style="fill:#ffb454">Python  /  Pandas  /  Scikit-learn</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="CarValue: Car records, Data cleaning, Feature engineering, Regression training, Price estimate">
+  <defs>
+    <linearGradient id="cvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1121"/>
+      <stop offset="100%" stop-color="#141e38"/>
+    </linearGradient>
+    <radialGradient id="cvGlow" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .flow { stroke-dasharray: 6 8; animation: f 1s linear infinite; }
+    @keyframes f { to { stroke-dashoffset: -14; } }
+    .stepBox { animation: sGlow 5s ease-in-out infinite; }
+    @keyframes sGlow {
+      0%, 28%, 100% { stroke-opacity: 0.3; }
+      12% { stroke-opacity: 1; }
+    }
+    .liveDot { animation: lPulse 2s ease-in-out infinite; }
+    @keyframes lPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .stepBox, .liveDot { animation: none; }
+    }
+  </style>
+
+  <rect width="900" height="320" rx="18" fill="url(#cvBg)"/>
+  <rect width="900" height="320" rx="18" fill="url(#cvGlow)"/>
+  <rect x="1" y="1" width="898" height="318" rx="17" fill="none" stroke="#283553" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="48" font-size="30" font-weight="800" fill="#f8fafc">CarValue</text>
+  <text x="28" y="76" font-size="16" fill="#94a3b8">End-to-end used car price estimation trained on 15,000+ vehicle records</text>
+  <rect x="28" y="88" width="76" height="4" rx="2" fill="#fbbf24"/>
+
+  <!-- Top Right Mini Sparkline + Live Pill -->
+  <g transform="translate(620, 22)">
+    <path d="M 0 32 Q 25 28 45 18 T 90 6" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="90" cy="6" r="3.5" fill="#fde68a"/>
+  </g>
+  <rect x="740" y="24" width="132" height="28" rx="14" fill="#261d0b" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <circle cx="758" cy="38" r="4.5" fill="#34d399" class="liveDot"/>
+  <text x="770" y="42" font-size="11" font-weight="700" fill="#f8fafc" class="mono">ML · 15K+ ROWS</text>
+
+  <!-- 5-Stage ML Pipeline -->
+  <!-- Stage 1: Car records -->
+  <g transform="translate(24, 118)">
+    <rect width="144" height="122" rx="14" fill="#131e38" stroke="#fbbf24" stroke-width="2" class="stepBox" style="animation-delay:0s"/>
+    <circle cx="72" cy="40" r="20" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <!-- Database Icon -->
+    <ellipse cx="72" cy="33" rx="10" ry="4" fill="none" stroke="#fbbf24" stroke-width="2"/>
+    <path d="M 62 33 V 47 C 62 49.5 82 49.5 82 47 V 33" fill="none" stroke="#fbbf24" stroke-width="2"/>
+    <path d="M 62 40 C 62 42.5 82 42.5 82 40" fill="none" stroke="#fde68a" stroke-width="1.6"/>
+    <text x="72" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">Car</text>
+    <text x="72" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">records</text>
+  </g>
+  <path class="flow" d="M 171 179 H 199" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Stage 2: Data cleaning -->
+  <g transform="translate(202, 118)">
+    <rect width="144" height="122" rx="14" fill="#131e38" stroke="#fbbf24" stroke-width="2" class="stepBox" style="animation-delay:1s"/>
+    <circle cx="72" cy="40" r="20" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <!-- Filter / Funnel Icon -->
+    <polygon points="60,31 84,31 75,41 75,50 69,47 69,41" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round"/>
+    <text x="72" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">Data</text>
+    <text x="72" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">cleaning</text>
+  </g>
+  <path class="flow" d="M 349 179 H 377" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Stage 3: Feature engineering -->
+  <g transform="translate(380, 118)">
+    <rect width="144" height="122" rx="14" fill="#131e38" stroke="#fbbf24" stroke-width="2" class="stepBox" style="animation-delay:2s"/>
+    <circle cx="72" cy="40" r="20" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <!-- Sliders / Tuning Icon -->
+    <line x1="62" y1="34" x2="82" y2="34" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="68" cy="34" r="3" fill="#fde68a"/>
+    <line x1="62" y1="44" x2="82" y2="44" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="76" cy="44" r="3" fill="#fde68a"/>
+    <text x="72" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">Feature</text>
+    <text x="72" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">engineering</text>
+  </g>
+  <path class="flow" d="M 527 179 H 555" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Stage 4: Regression training -->
+  <g transform="translate(558, 118)">
+    <rect width="144" height="122" rx="14" fill="#131e38" stroke="#fbbf24" stroke-width="2" class="stepBox" style="animation-delay:3s"/>
+    <circle cx="72" cy="40" r="20" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <!-- Trendline / Model Icon -->
+    <path d="M 61 48 L 69 41 L 75 43 L 83 32" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="83" cy="32" r="2.5" fill="#fde68a"/>
+    <text x="72" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">Regression</text>
+    <text x="72" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">training</text>
+  </g>
+  <path class="flow" d="M 705 179 H 733" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Stage 5: Price estimate -->
+  <g transform="translate(736, 118)">
+    <rect width="140" height="122" rx="14" fill="#131e38" stroke="#fbbf24" stroke-width="2" class="stepBox" style="animation-delay:4s"/>
+    <circle cx="70" cy="40" r="20" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <!-- Price Tag / Gauge Icon -->
+    <path d="M 61 44 A 11 11 0 1 1 79 44" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="70" y1="42" x2="77" y2="35" stroke="#fde68a" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="70" cy="42" r="2.5" fill="#fbbf24"/>
+    <text x="70" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">Price</text>
+    <text x="70" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">estimate</text>
+  </g>
+
+  <!-- Tech Pills -->
+  <g transform="translate(24, 266)">
+    <rect x="0" y="0" width="96" height="30" rx="8" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="48" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#fde68a" class="mono">Python</text>
+
+    <rect x="108" y="0" width="96" height="30" rx="8" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="156" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#fde68a" class="mono">Pandas</text>
+
+    <rect x="216" y="0" width="132" height="30" rx="8" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="282" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#fde68a" class="mono">Scikit-learn</text>
+
+    <rect x="360" y="0" width="166" height="30" rx="8" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="443" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#fde68a" class="mono">Feature Pipeline</text>
+  </g>
+</svg>

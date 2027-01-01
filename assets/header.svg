@@ -1,7 +1,229 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sanjeeb Kumar: AI/ML Engineer, Software Developer, Data Scientist">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f7fb}
-.flow{stroke-dasharray:6 8;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-14}}
-.box{animation:g 5s ease-in-out infinite}@keyframes g{0%,30%,100%{stroke-opacity:.25}12%{stroke-opacity:1}}
-.r{opacity:0;animation:r 9s infinite}@keyframes r{0%{opacity:0}5%,30%{opacity:1}35%,100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.flow,.box{animation:none}.r{animation:none}.r1{opacity:1}}</style>
-<rect width="1200" height="320" rx="18" fill="#101a33"/><path d="M640 40V275H1165" stroke="#3a4a6b" stroke-width="2" fill="none"/><circle cx="660" cy="261" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="670" cy="270" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.07s" repeatCount="indefinite"/></circle><circle cx="680" cy="236" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.14s" repeatCount="indefinite"/></circle><circle cx="690" cy="248" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.21s" repeatCount="indefinite"/></circle><circle cx="700" cy="213" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.28s" repeatCount="indefinite"/></circle><circle cx="710" cy="231" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.35s" repeatCount="indefinite"/></circle><circle cx="720" cy="206" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.42s" repeatCount="indefinite"/></circle><circle cx="730" cy="225" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.49s" repeatCount="indefinite"/></circle><circle cx="740" cy="217" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.56s" repeatCount="indefinite"/></circle><circle cx="750" cy="228" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.63s" repeatCount="indefinite"/></circle><circle cx="760" cy="204" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.70s" repeatCount="indefinite"/></circle><circle cx="770" cy="191" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.77s" repeatCount="indefinite"/></circle><circle cx="780" cy="188" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.84s" repeatCount="indefinite"/></circle><circle cx="790" cy="170" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.91s" repeatCount="indefinite"/></circle><circle cx="800" cy="223" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="0.98s" repeatCount="indefinite"/></circle><circle cx="810" cy="158" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.05s" repeatCount="indefinite"/></circle><circle cx="820" cy="187" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.12s" repeatCount="indefinite"/></circle><circle cx="830" cy="195" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.19s" repeatCount="indefinite"/></circle><circle cx="840" cy="176" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.26s" repeatCount="indefinite"/></circle><circle cx="850" cy="151" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.33s" repeatCount="indefinite"/></circle><circle cx="860" cy="178" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.40s" repeatCount="indefinite"/></circle><circle cx="870" cy="192" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.47s" repeatCount="indefinite"/></circle><circle cx="880" cy="186" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.54s" repeatCount="indefinite"/></circle><circle cx="890" cy="134" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.61s" repeatCount="indefinite"/></circle><circle cx="900" cy="157" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.68s" repeatCount="indefinite"/></circle><circle cx="910" cy="165" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.75s" repeatCount="indefinite"/></circle><circle cx="920" cy="195" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.82s" repeatCount="indefinite"/></circle><circle cx="930" cy="144" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.89s" repeatCount="indefinite"/></circle><circle cx="940" cy="143" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="1.96s" repeatCount="indefinite"/></circle><circle cx="950" cy="163" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.03s" repeatCount="indefinite"/></circle><circle cx="960" cy="107" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.10s" repeatCount="indefinite"/></circle><circle cx="970" cy="120" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.17s" repeatCount="indefinite"/></circle><circle cx="980" cy="89" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.24s" repeatCount="indefinite"/></circle><circle cx="990" cy="112" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.31s" repeatCount="indefinite"/></circle><circle cx="1000" cy="102" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.38s" repeatCount="indefinite"/></circle><circle cx="1010" cy="101" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.45s" repeatCount="indefinite"/></circle><circle cx="1020" cy="121" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.52s" repeatCount="indefinite"/></circle><circle cx="1030" cy="116" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.59s" repeatCount="indefinite"/></circle><circle cx="1040" cy="107" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.66s" repeatCount="indefinite"/></circle><circle cx="1050" cy="89" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.73s" repeatCount="indefinite"/></circle><circle cx="1060" cy="80" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.80s" repeatCount="indefinite"/></circle><circle cx="1070" cy="63" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.87s" repeatCount="indefinite"/></circle><circle cx="1080" cy="89" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="2.94s" repeatCount="indefinite"/></circle><circle cx="1090" cy="88" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="3.01s" repeatCount="indefinite"/></circle><circle cx="1100" cy="66" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="3.08s" repeatCount="indefinite"/></circle><circle cx="1110" cy="52" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="3.15s" repeatCount="indefinite"/></circle><circle cx="1120" cy="49" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="3.22s" repeatCount="indefinite"/></circle><circle cx="1130" cy="73" r="4" fill="#5ec8e5"><animate attributeName="r" values="3;6;3" dur="3s" begin="3.29s" repeatCount="indefinite"/></circle><path class="flow" d="M660 250L1150 60" stroke="#ffb454" stroke-width="5"/><text x="56" y="125" font-size="64" font-weight="700">Sanjeeb Kumar</text><text class="r r1" style="animation-delay:0s;fill:#ffb454" x="58" y="185" font-size="29">AI/ML Engineer</text><text class="r r2" style="animation-delay:3s;fill:#ffb454" x="58" y="185" font-size="29">Software Developer</text><text class="r r3" style="animation-delay:6s;fill:#ffb454" x="58" y="185" font-size="29">Data Scientist</text><text x="58" y="235" font-size="21" style="fill:#a9b8d0">B.Tech CSE (2027), Lovely Professional University</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Sanjeeb Kumar: AI/ML Engineer, Software Developer, Data Scientist">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e1c"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c36"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="82%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbAmber" cx="18%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="55%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect width="1200" height="380" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    .role { opacity: 0; animation: roleCycle 9s infinite; }
+    .role1 { animation-delay: 0s; }
+    .role2 { animation-delay: 3s; }
+    .role3 { animation-delay: 6s; }
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(6px); }
+      6%, 28% { opacity: 1; transform: translateY(0px); }
+      34%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .pulseDot { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .flowPath { stroke-dasharray: 8 10; animation: dashFlow 1.6s linear infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -18; } }
+    .scanLine { animation: scan 5s ease-in-out infinite; }
+    @keyframes scan {
+      0%, 100% { transform: translateX(0px); opacity: 0.35; }
+      50% { transform: translateX(380px); opacity: 0.75; }
+    }
+    .nodePulse { animation: nodeGlow 3s ease-in-out infinite; }
+    @keyframes nodeGlow {
+      0%, 100% { fill-opacity: 0.85; }
+      50% { fill-opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .role, .pulseDot, .flowPath, .scanLine, .nodePulse { animation: none; }
+      .role1 { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Canvas -->
+    <rect width="1200" height="380" fill="url(#bgGrad)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#orbCyan)"/>
+    <rect width="1200" height="380" fill="url(#orbAmber)"/>
+    <rect width="1200" height="380" fill="url(#orbViolet)"/>
+
+    <!-- Outer glass border -->
+    <rect x="1" y="1" width="1198" height="378" rx="19" fill="none" stroke="#283553" stroke-width="1.5"/>
+
+    <!-- LEFT SECTION: Identity & Status -->
+    <!-- Status Pill -->
+    <rect x="52" y="42" width="388" height="32" rx="16" fill="#131e38" stroke="#2a3b61" stroke-width="1"/>
+    <circle cx="72" cy="58" r="5" fill="#34d399" class="pulseDot" filter="url(#glow)"/>
+    <text x="86" y="63" font-size="12" font-weight="600" letter-spacing="1.1" fill="#cbd5e1" class="mono">OPEN TO AI/ML, SWE &amp; DATA ROLES</text>
+
+    <!-- Main Name -->
+    <text x="52" y="148" font-size="64" font-weight="800" letter-spacing="-1.5" fill="url(#nameGrad)">Sanjeeb Kumar</text>
+
+    <!-- Animated Role Switcher -->
+    <rect x="52" y="172" width="6" height="36" rx="3" fill="#fbbf24"/>
+    <text x="72" y="200" font-size="28" font-weight="700" fill="#fbbf24" class="role role1">AI / ML Engineer</text>
+    <text x="72" y="200" font-size="28" font-weight="700" fill="#38bdf8" class="role role2">Software Developer</text>
+    <text x="72" y="200" font-size="28" font-weight="700" fill="#a78bfa" class="role role3">Data Scientist</text>
+
+    <!-- Education & Tagline -->
+    <text x="52" y="246" font-size="18" font-weight="500" fill="#94a3b8">B.Tech CSE (2027) · Lovely Professional University</text>
+    <text x="52" y="274" font-size="15" fill="#64748b">Turning raw data into predictive models, interactive dashboards &amp; scalable web apps.</text>
+
+    <!-- KPI Highlight Pills -->
+    <g transform="translate(52, 302)">
+      <rect x="0" y="0" width="138" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
+      <text x="16" y="18" font-size="11" fill="#94a3b8" class="mono">OFFERS</text>
+      <text x="16" y="34" font-size="14" font-weight="700" fill="#a78bfa">Accenture · TCS</text>
+
+      <rect x="150" y="0" width="128" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
+      <text x="166" y="18" font-size="11" fill="#94a3b8" class="mono">PATENTS</text>
+      <text x="166" y="34" font-size="14" font-weight="700" fill="#fbbf24">2 Filed (India)</text>
+
+      <rect x="290" y="0" width="154" height="42" rx="10" fill="#131e38" stroke="#2d3f66" stroke-width="1"/>
+      <text x="306" y="18" font-size="11" fill="#94a3b8" class="mono">LIVE BUILDS</text>
+      <text x="306" y="34" font-size="14" font-weight="700" fill="#34d399">ML · Django · BI</text>
+    </g>
+
+    <!-- RIGHT SECTION: Pictorial Neural + Regression Telemetry Panel -->
+    <g transform="translate(650, 34)">
+      <rect x="0" y="0" width="504" height="312" rx="16" fill="#0d1427" fill-opacity="0.88" stroke="#263554" stroke-width="1.2"/>
+      <!-- Panel Header -->
+      <circle cx="22" cy="22" r="5" fill="#f472b6"/>
+      <circle cx="38" cy="22" r="5" fill="#fbbf24"/>
+      <circle cx="54" cy="22" r="5" fill="#34d399"/>
+      <text x="76" y="26" font-size="12" fill="#94a3b8" class="mono">pipeline://ml-analytics-engine</text>
+      <rect x="406" y="12" width="82" height="20" rx="10" fill="#0f2922" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="447" y="26" font-size="10" font-weight="700" text-anchor="middle" fill="#34d399" class="mono">ACTIVE</text>
+      <line x1="0" y1="42" x2="504" y2="42" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Neural Network Layer Diagram (Left side of panel) -->
+      <g transform="translate(24, 62)">
+        <text x="0" y="8" font-size="11" fill="#64748b" class="mono">NEURAL FLOW</text>
+        <!-- Connections -->
+        <g stroke="#334155" stroke-width="1.2" opacity="0.8">
+          <line x1="22" y1="44" x2="86" y2="34"/>
+          <line x1="22" y1="44" x2="86" y2="84"/>
+          <line x1="22" y1="94" x2="86" y2="34"/>
+          <line x1="22" y1="94" x2="86" y2="84"/>
+          <line x1="22" y1="94" x2="86" y2="134"/>
+          <line x1="22" y1="144" x2="86" y2="84"/>
+          <line x1="22" y1="144" x2="86" y2="134"/>
+          <line x1="86" y1="34" x2="148" y2="62"/>
+          <line x1="86" y1="84" x2="148" y2="62"/>
+          <line x1="86" y1="84" x2="148" y2="112"/>
+          <line x1="86" y1="134" x2="148" y2="112"/>
+        </g>
+        <!-- Animated Signal Pulses -->
+        <path d="M22 44 L86 84 L148 62" fill="none" stroke="#38bdf8" stroke-width="2" class="flowPath"/>
+        <path d="M22 144 L86 84 L148 112" fill="none" stroke="#fbbf24" stroke-width="2" class="flowPath"/>
+
+        <!-- Input Nodes -->
+        <circle cx="22" cy="44" r="7" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="22" cy="94" r="7" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="22" cy="144" r="7" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+        <!-- Hidden Nodes -->
+        <circle cx="86" cy="34" r="8" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+        <circle cx="86" cy="84" r="9" fill="#a78bfa" fill-opacity="0.25" stroke="#a78bfa" stroke-width="2.2" filter="url(#glow)"/>
+        <circle cx="86" cy="134" r="8" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+        <!-- Output Nodes -->
+        <circle cx="148" cy="62" r="8" fill="#fbbf24" fill-opacity="0.25" stroke="#fbbf24" stroke-width="2"/>
+        <circle cx="148" cy="112" r="8" fill="#34d399" fill-opacity="0.25" stroke="#34d399" stroke-width="2"/>
+
+        <text x="22" y="182" font-size="10" text-anchor="middle" fill="#64748b" class="mono">INPUT</text>
+        <text x="86" y="182" font-size="10" text-anchor="middle" fill="#64748b" class="mono">HIDDEN</text>
+        <text x="148" y="182" font-size="10" text-anchor="middle" fill="#64748b" class="mono">PREDICT</text>
+      </g>
+
+      <!-- Divider -->
+      <line x1="204" y1="58" x2="204" y2="294" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Regression & Trend Chart (Right side of panel) -->
+      <g transform="translate(222, 62)">
+        <text x="0" y="8" font-size="11" fill="#64748b" class="mono">MODEL FIT · R² TREND</text>
+
+        <!-- Axes -->
+        <line x1="0" y1="168" x2="258" y2="168" stroke="#334155" stroke-width="1.5"/>
+        <line x1="0" y1="24" x2="0" y2="168" stroke="#334155" stroke-width="1.5"/>
+        <!-- Subtle horizontal guides -->
+        <line x1="0" y1="120" x2="258" y2="120" stroke="#1e293b" stroke-dasharray="3 4"/>
+        <line x1="0" y1="72" x2="258" y2="72" stroke="#1e293b" stroke-dasharray="3 4"/>
+
+        <!-- Area under regression -->
+        <polygon points="8,156 58,132 108,112 158,86 208,60 250,36 250,168 8,168" fill="url(#areaGrad)"/>
+
+        <!-- Scatter Data Points -->
+        <circle cx="18" cy="148" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+        <circle cx="38" cy="154" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="0.2s" repeatCount="indefinite"/></circle>
+        <circle cx="55" cy="126" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+        <circle cx="76" cy="135" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></circle>
+        <circle cx="96" cy="108" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+        <circle cx="116" cy="118" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="1.0s" repeatCount="indefinite"/></circle>
+        <circle cx="136" cy="92" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+        <circle cx="158" cy="96" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="1.4s" repeatCount="indefinite"/></circle>
+        <circle cx="182" cy="70" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="1.6s" repeatCount="indefinite"/></circle>
+        <circle cx="204" cy="66" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="1.8s" repeatCount="indefinite"/></circle>
+        <circle cx="228" cy="46" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="2.0s" repeatCount="indefinite"/></circle>
+        <circle cx="246" cy="40" r="3.5" fill="#38bdf8"><animate attributeName="r" values="3;5;3" dur="2.8s" begin="2.2s" repeatCount="indefinite"/></circle>
+
+        <!-- Glowing Regression Line -->
+        <path d="M 8 156 L 250 36" fill="none" stroke="url(#lineGrad)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/>
+        <path d="M 8 156 L 250 36" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="flowPath" opacity="0.8"/>
+
+        <!-- Bottom Mini Metrics -->
+        <rect x="0" y="186" width="80" height="38" rx="8" fill="#131e38" stroke="#243252"/>
+        <text x="10" y="201" font-size="9" fill="#64748b" class="mono">RECORDS</text>
+        <text x="10" y="216" font-size="12" font-weight="700" fill="#fbbf24">15,000+</text>
+
+        <rect x="89" y="186" width="80" height="38" rx="8" fill="#131e38" stroke="#243252"/>
+        <text x="99" y="201" font-size="9" fill="#64748b" class="mono">STACK</text>
+        <text x="99" y="216" font-size="12" font-weight="700" fill="#38bdf8">Py / SQL</text>
+
+        <rect x="178" y="186" width="80" height="38" rx="8" fill="#131e38" stroke="#243252"/>
+        <text x="188" y="201" font-size="9" fill="#64748b" class="mono">BI / WEB</text>
+        <text x="188" y="216" font-size="12" font-weight="700" fill="#34d399">Django/BI</text>
+      </g>
+    </g>
+  </g>
+</svg>

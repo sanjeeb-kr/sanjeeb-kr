@@ -1,1 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="Training and certificates: AI-Powered NLP training, Data Structures and Algorithms, Cloud Computing, Object Oriented Programming, Software Engineering: Implementation and Testing, SQL: A Practical Introduction"><style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.b{animation:g 4s ease-in-out infinite}@keyframes g{0%,100%{stroke-opacity:.25}50%{stroke-opacity:1}}@media (prefers-reduced-motion:reduce){.b{animation:none}}</style><rect x="4" y="4" width="290" height="138" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:0.0s" x="4" y="4" width="290" height="138" rx="16" fill="none" stroke="#ff7eb6" stroke-width="3"/><text x="22" y="44" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">AI-Powered NLP training</text><text x="22" y="72" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb"></text><text x="22" y="116" font-size="18" font-weight="400" text-anchor="start" style="fill:#ff7eb6">AlgoTutor, 2025</text><rect x="305" y="4" width="290" height="138" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:0.5s" x="305" y="4" width="290" height="138" rx="16" fill="none" stroke="#ffb454" stroke-width="3"/><text x="323" y="44" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Data Structures and</text><text x="323" y="72" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Algorithms</text><text x="323" y="116" font-size="18" font-weight="400" text-anchor="start" style="fill:#ffb454">AlgoTutor, 2025</text><rect x="606" y="4" width="290" height="138" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:1.0s" x="606" y="4" width="290" height="138" rx="16" fill="none" stroke="#5ee0a0" stroke-width="3"/><text x="624" y="44" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Cloud Computing</text><text x="624" y="72" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb"></text><text x="624" y="116" font-size="18" font-weight="400" text-anchor="start" style="fill:#5ee0a0">NPTEL, 2025</text><rect x="4" y="154" width="290" height="138" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:1.5s" x="4" y="154" width="290" height="138" rx="16" fill="none" stroke="#ff7eb6" stroke-width="3"/><text x="22" y="194" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Object Oriented</text><text x="22" y="222" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Programming</text><text x="22" y="266" font-size="18" font-weight="400" text-anchor="start" style="fill:#ff7eb6">iamneo, 2024</text><rect x="305" y="154" width="290" height="138" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:2.0s" x="305" y="154" width="290" height="138" rx="16" fill="none" stroke="#ffb454" stroke-width="3"/><text x="323" y="194" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Software Engineering:</text><text x="323" y="222" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Implementation and Testing</text><text x="323" y="266" font-size="18" font-weight="400" text-anchor="start" style="fill:#ffb454">Coursera, 2024</text><rect x="606" y="154" width="290" height="138" rx="16" fill="#101a33"/><rect class="b" style="animation-delay:2.5s" x="606" y="154" width="290" height="138" rx="16" fill="none" stroke="#5ee0a0" stroke-width="3"/><text x="624" y="194" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">SQL: A Practical</text><text x="624" y="222" font-size="20" font-weight="700" text-anchor="start" style="fill:#f4f7fb">Introduction</text><text x="624" y="266" font-size="18" font-weight="400" text-anchor="start" style="fill:#5ee0a0">Coursera, 2024</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" width="900" height="324" role="img" aria-label="Training and certificates: AI-Powered NLP training, Data Structures and Algorithms, Cloud Computing, Object Oriented Programming, Software Engineering: Implementation and Testing, SQL: A Practical Introduction">
+  <defs>
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1121"/>
+      <stop offset="100%" stop-color="#141e38"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .certBorder { animation: cPulse 5s ease-in-out infinite; }
+    @keyframes cPulse {
+      0%, 100% { stroke-opacity: 0.3; }
+      50% { stroke-opacity: 0.95; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .certBorder { animation: none; }
+    }
+  </style>
+
+  <!-- CERT 1: AI-Powered NLP -->
+  <g transform="translate(4, 4)">
+    <rect width="290" height="152" rx="16" fill="url(#certBg)"/>
+    <rect width="290" height="152" rx="16" fill="none" stroke="#f472b6" stroke-width="2" class="certBorder" style="animation-delay:0s"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#291736" stroke="#f472b6" stroke-opacity="0.5"/>
+    <circle cx="34" cy="34" r="6" fill="none" stroke="#f472b6" stroke-width="2"/>
+    <circle cx="34" cy="34" r="2" fill="#f9a8d4"/>
+    <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">AI-Powered NLP</text>
+    <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Training</text>
+    <rect x="18" y="116" width="136" height="22" rx="6" fill="#1a1f36" stroke="#f472b6" stroke-opacity="0.35"/>
+    <text x="86" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#f9a8d4" class="mono">AlgoTutor · 2025</text>
+  </g>
+
+  <!-- CERT 2: DSA -->
+  <g transform="translate(305, 4)">
+    <rect width="290" height="152" rx="16" fill="url(#certBg)"/>
+    <rect width="290" height="152" rx="16" fill="none" stroke="#fbbf24" stroke-width="2" class="certBorder" style="animation-delay:0.8s"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <circle cx="34" cy="28" r="2.5" fill="#fbbf24"/>
+    <circle cx="27" cy="39" r="2.5" fill="#fbbf24"/>
+    <circle cx="41" cy="39" r="2.5" fill="#fbbf24"/>
+    <path d="M 34 30 L 27 37 M 34 30 L 41 37" stroke="#fde68a" stroke-width="1.6"/>
+    <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Data Structures and</text>
+    <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Algorithms</text>
+    <rect x="18" y="116" width="136" height="22" rx="6" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <text x="86" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#fde68a" class="mono">AlgoTutor · 2025</text>
+  </g>
+
+  <!-- CERT 3: Cloud Computing -->
+  <g transform="translate(606, 4)">
+    <rect width="290" height="152" rx="16" fill="url(#certBg)"/>
+    <rect width="290" height="152" rx="16" fill="none" stroke="#34d399" stroke-width="2" class="certBorder" style="animation-delay:1.6s"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#0d2b24" stroke="#34d399" stroke-opacity="0.5"/>
+    <path d="M 27 39 H 41 C 43 39 44 37 43 35 C 42 33 40 33 39 33 C 38 30 35 28 32 29 C 29 30 28 33 28 34 C 26 35 25 38 27 39 Z" fill="none" stroke="#34d399" stroke-width="1.8"/>
+    <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Cloud Computing</text>
+    <text x="18" y="99" font-size="14" fill="#94a3b8">Distributed systems &amp; cloud</text>
+    <rect x="18" y="116" width="114" height="22" rx="6" fill="#1a1f36" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="75" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#a7f3d0" class="mono">NPTEL · 2025</text>
+  </g>
+
+  <!-- CERT 4: OOP -->
+  <g transform="translate(4, 168)">
+    <rect width="290" height="152" rx="16" fill="url(#certBg)"/>
+    <rect width="290" height="152" rx="16" fill="none" stroke="#a78bfa" stroke-width="2" class="certBorder" style="animation-delay:2.4s"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#1e1b4b" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <rect x="27" y="27" width="14" height="14" rx="2.5" fill="none" stroke="#a78bfa" stroke-width="2"/>
+    <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Object Oriented</text>
+    <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Programming</text>
+    <rect x="18" y="116" width="118" height="22" rx="6" fill="#1a1f36" stroke="#a78bfa" stroke-opacity="0.35"/>
+    <text x="77" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#ddd6fe" class="mono">iamneo · 2024</text>
+  </g>
+
+  <!-- CERT 5: Software Engineering -->
+  <g transform="translate(305, 168)">
+    <rect width="290" height="152" rx="16" fill="url(#certBg)"/>
+    <rect width="290" height="152" rx="16" fill="none" stroke="#38bdf8" stroke-width="2" class="certBorder" style="animation-delay:3.2s"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#0c263b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <path d="M 28 34 L 32 38 L 41 29" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">Software Engineering:</text>
+    <text x="18" y="99" font-size="16" font-weight="700" fill="#f8fafc">Implementation &amp; Testing</text>
+    <rect x="18" y="116" width="132" height="22" rx="6" fill="#1a1f36" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <text x="84" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#bae6fd" class="mono">Coursera · 2024</text>
+  </g>
+
+  <!-- CERT 6: SQL -->
+  <g transform="translate(606, 168)">
+    <rect width="290" height="152" rx="16" fill="url(#certBg)"/>
+    <rect width="290" height="152" rx="16" fill="none" stroke="#fbbf24" stroke-width="2" class="certBorder" style="animation-delay:4.0s"/>
+    <rect x="18" y="18" width="32" height="32" rx="8" fill="#29200b" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <ellipse cx="34" cy="29" rx="7" ry="3" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+    <path d="M 27 29 V 39 C 27 41 41 41 41 39 V 29" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="18" y="76" font-size="18" font-weight="700" fill="#f8fafc">SQL: A Practical</text>
+    <text x="18" y="99" font-size="18" font-weight="700" fill="#f8fafc">Introduction</text>
+    <rect x="18" y="116" width="132" height="22" rx="6" fill="#1a1f36" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <text x="84" y="131" text-anchor="middle" font-size="11" font-weight="600" fill="#fde68a" class="mono">Coursera · 2024</text>
+  </g>
+</svg>
