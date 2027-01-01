@@ -12,51 +12,14 @@ I build things that turn data into something people can use: price prediction mo
 
 ## Projects
 
-Click a project to open it.
+<p align="center"><a href="https://artconnect-dak2.onrender.com/"><img src="./assets/artconnect.svg" alt="ArtConnect" width="100%"></a></p>
+<p align="center"><a href="https://artconnect-dak2.onrender.com/"><img src="https://img.shields.io/badge/Open_live-14213d?style=for-the-badge" alt="Open ArtConnect live"></a> <a href="https://github.com/sanjeeb-kr/ArtConnect"><img src="https://img.shields.io/badge/View_code-14213d?style=for-the-badge&logo=github" alt="ArtConnect code"></a></p>
 
-<details open>
-<summary><b>ArtConnect</b>: a marketplace connecting artists and clients</summary>
-<br>
+<p align="center"><a href="https://l-car-price-predictor.onrender.com/"><img src="./assets/carvalue.svg" alt="CarValue" width="100%"></a></p>
+<p align="center"><a href="https://l-car-price-predictor.onrender.com/"><img src="https://img.shields.io/badge/Open_live-14213d?style=for-the-badge" alt="Open CarValue live"></a> <a href="https://github.com/sanjeeb-kr/l_car_price_predictor"><img src="https://img.shields.io/badge/View_code-14213d?style=for-the-badge&logo=github" alt="CarValue code"></a></p>
 
-- Artist profiles, portfolios, services and commissions
-- Authentication with role-based access, ratings and reviews
-- Work-status tracking and automatic earnings totals
-
-`Python` `Django` `PostgreSQL` `Tailwind CSS`
-
-**[Live app](https://artconnect-dak2.onrender.com/)** | **[Code](https://github.com/sanjeeb-kr/ArtConnect)**
-
-```mermaid
-flowchart LR
-  C[Client] --> D[Discover artists] --> R[Request commission] --> T[Track work] --> V[Rate and review]
-  A[Artist] --> P[Portfolio and services] --> D
-  T --> E[Earnings summary]
-```
-</details>
-
-<details>
-<summary><b>CarValue</b>: used car price estimation</summary>
-<br>
-
-- Regression models trained on 15,000+ car records
-- Preprocessing, feature engineering and evaluation with Scikit-learn
-
-`Python` `Pandas` `Scikit-learn`
-
-**[Live app](https://l-car-price-predictor.onrender.com/)** | **[Code](https://github.com/sanjeeb-kr/l_car_price_predictor)**
-</details>
-
-<details>
-<summary><b>Property Pricing Analytics</b>: New York sales dashboard</summary>
-<br>
-
-- Borough-level sales trends with slicers and KPI cards
-- DAX, Power Query and data modelling
-
-`Power BI` `DAX` `Power Query`
-
-**[Live dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D)**
-</details>
+<p align="center"><a href="https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D"><img src="./assets/property.svg" alt="Property Pricing Analytics" width="100%"></a></p>
+<p align="center"><a href="https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D"><img src="https://img.shields.io/badge/Open_live-14213d?style=for-the-badge" alt="Open Property Pricing Analytics live"></a></p>
 
 ## Toolbox
 
