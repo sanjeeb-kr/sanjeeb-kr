@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/header.svg" alt="Sanjeeb Kumar, data science, machine learning and Django developer" width="100%"></p>
+<p align="center"><img src="./assets/header.svg" alt="Sanjeeb Kumar: AI/ML Engineer, Software Developer, Data Scientist" width="100%"></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sanjeeb-kr"><img src="https://img.shields.io/badge/LinkedIn-14213d?style=for-the-badge" alt="LinkedIn"></a>
@@ -8,7 +8,11 @@
 <a href="https://www.instagram.com/sanjeeb._.18/"><img src="https://img.shields.io/badge/Instagram-14213d?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"></a>
 </p>
 
-I build things that turn data into something people can use: price prediction models, dashboards and Django web apps. I'm looking for **internships and full-time roles** in data science, AI/ML, data analysis and software engineering.
+I build things that turn data into something people can use: price prediction models, dashboards and Django web apps. I'm interested in **AI/ML, software development and data science** roles.
+
+## Offers
+
+<p align="center"><img src="./assets/offers.svg" alt="Offer letters from Accenture and TCS" width="100%"></p>
 
 ## Projects
 
@@ -27,10 +31,6 @@ I build things that turn data into something people can use: price prediction mo
 
 Also: SQL, Pandas, NumPy, Apache Spark, Apache Hadoop, Power BI and Excel.
 
-## Problem solving
-
-<p align="center"><a href="https://leetcode.com/u/sanjeeb_18/"><img src="https://leetcard.jacoblin.cool/sanjeeb_18?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode statistics"></a></p>
-
 ## GitHub activity
 
 <p align="center">
@@ -45,33 +45,11 @@ Also: SQL, Pandas, NumPy, Apache Spark, Apache Hadoop, Power BI and Excel.
 </picture>
 </p>
 
-## Patents, training and certificates
+## Patents
 
-<details>
-<summary><b>Two patent applications filed in India</b></summary>
-<br>
+<p align="center"><img src="./assets/patents.svg" alt="Patent applications: Adaptive Predictive Synchronization System for Digital Twin-Based Industrial Safety (202611098351) and Intelligent Multi-User Augmented Reality Laboratory (202511052915)" width="100%"></p>
 
-| Title | Application no. | Filed |
-|---|---|---|
-| Adaptive Predictive Synchronization System for Digital Twin-Based Industrial Safety | 202611098351 | 2026 |
-| Intelligent Multi-User Augmented Reality Laboratory | 202511052915 | 2025 |
-</details>
+## Training and certificates
 
-<details>
-<summary><b>Training and certificates</b></summary>
-<br>
+<p align="center"><img src="./assets/certificates.svg" alt="AI-Powered NLP, Data Structures and Algorithms, Cloud Computing, OOP, Software Engineering, SQL" width="100%"></p>
 
-- AI-Powered NLP training, AlgoTutor (2025): built an extractive news summarizer
-- Mastering Data Structures and Algorithms, AlgoTutor (2025)
-- Cloud Computing, NPTEL (2025)
-- Object Oriented Programming, iamneo (2024)
-- Software Engineering: Implementation and Testing, Coursera (2024)
-- SQL: A Practical Introduction, Coursera (2024)
-</details>
-
-<details>
-<summary><b>Beyond code</b></summary>
-<br>
-
-I run regularly, and I value discipline and adaptability.
-</details>
