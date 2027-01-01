@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Sanjeeb Kumar: AI/ML Engineer, Software Developer, Data Scientist" width="100%">
+  <img src="./assets/header.svg?v=2" alt="Sanjeeb Kumar: AI/ML Engineer, Software Developer, Data Scientist" width="100%">
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 ## Campus Offers
 
 <p align="center">
-  <img src="./assets/offers.svg" alt="Offer letters from Accenture and TCS" width="100%">
+  <img src="./assets/offers.svg?v=2" alt="Offer letters from Accenture and TCS" width="100%">
 </p>
 
 ---
@@ -29,7 +29,7 @@
 
 ### 1. ArtConnect — Artist & Client Commission Marketplace
 <p align="center">
-  <a href="https://artconnect-dak2.onrender.com/"><img src="./assets/artconnect.svg" alt="ArtConnect architecture flow" width="100%"></a>
+  <a href="https://artconnect-dak2.onrender.com/"><img src="./assets/artconnect.svg?v=2" alt="ArtConnect architecture flow" width="100%"></a>
 </p>
 <p align="center">
   <a href="https://artconnect-dak2.onrender.com/"><img src="https://img.shields.io/badge/Open_Live_App-0f172a?style=for-the-badge&logo=render&logoColor=f472b6" alt="Open ArtConnect live"></a>
@@ -48,7 +48,7 @@
 
 ### 2. CarValue — Used Car Price Estimator
 <p align="center">
-  <a href="https://l-car-price-predictor.onrender.com/"><img src="./assets/carvalue.svg" alt="CarValue ML pipeline" width="100%"></a>
+  <a href="https://l-car-price-predictor.onrender.com/"><img src="./assets/carvalue.svg?v=2" alt="CarValue ML pipeline" width="100%"></a>
 </p>
 <p align="center">
   <a href="https://l-car-price-predictor.onrender.com/"><img src="https://img.shields.io/badge/Open_Live_App-0f172a?style=for-the-badge&logo=render&logoColor=fbbf24" alt="Open CarValue live"></a>
@@ -67,7 +67,7 @@
 
 ### 3. Property Pricing Analytics — New York Sales Dashboard
 <p align="center">
-  <a href="https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D"><img src="./assets/property.svg" alt="Property Pricing Analytics BI pipeline" width="100%"></a>
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D"><img src="./assets/property.svg?v=2" alt="Property Pricing Analytics BI pipeline" width="100%"></a>
 </p>
 <p align="center">
   <a href="https://app.powerbi.com/view?r=eyJrIjoiM2ZhYTA4MGMtNTAyOC00NWQyLWFlZDYtM2ZmZWQ2NzRjOTBlIiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D"><img src="https://img.shields.io/badge/Open_Power_BI_Dashboard-0f172a?style=for-the-badge&logo=powerbi&logoColor=34d399" alt="Open Property Pricing Analytics live"></a>
@@ -86,7 +86,7 @@
 ## Technical Toolbox
 
 <p align="center">
-  <img src="./assets/toolbox.svg" alt="Technical Toolbox: Core Languages, AI/ML & Big Data, Web & Databases, BI & Developer Tooling" width="100%">
+  <img src="./assets/toolbox.svg?v=2" alt="Technical Toolbox: Core Languages, AI/ML & Big Data, Web & Databases, BI & Developer Tooling" width="100%">
 </p>
 
 <p align="center">
@@ -116,7 +116,7 @@
 ## Patents
 
 <p align="center">
-  <img src="./assets/patents.svg" alt="Patent applications: Adaptive Predictive Synchronization System for Digital Twin-Based Industrial Safety (202611098351) and Intelligent Multi-User Augmented Reality Laboratory (202511052915)" width="100%">
+  <img src="./assets/patents.svg?v=2" alt="Patent applications: Adaptive Predictive Synchronization System for Digital Twin-Based Industrial Safety (202611098351) and Intelligent Multi-User Augmented Reality Laboratory (202511052915)" width="100%">
 </p>
 
 ---
@@ -124,11 +124,11 @@
 ## Training & Certificates
 
 <p align="center">
-  <img src="./assets/certificates.svg" alt="AI-Powered NLP, Data Structures and Algorithms, Cloud Computing, OOP, Software Engineering, SQL" width="100%">
+  <img src="./assets/certificates.svg?v=2" alt="AI-Powered NLP, Data Structures and Algorithms, Cloud Computing, OOP, Software Engineering, SQL" width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Sanjeeb Kumar GitHub Profile Footer" width="100%">
+  <img src="./assets/footer.svg?v=2" alt="Sanjeeb Kumar GitHub Profile Footer" width="100%">
 </p>
